@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://rndmaccess.github.io/assorted-discoveries-wiki/sitemap.xml

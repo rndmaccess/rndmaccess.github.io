@@ -2,27 +2,58 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <!-- Keeps this page off Google, but lets it find my favicon! -->
-    <meta name="robots" content="noindex, follow">
-    <title>Website</title>
-
-    <!-- Legacy fallback for older browsers and crawlers -->
-    <link rel="icon" type="image/x-icon" href="/favicon.ico" sizes="32x32">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>rndm_access | Software Developer &amp; Modder</title>
 
     <!-- Standard size serving as the modern default choice -->
     <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
 
     <!-- iOS Home Screen Icon (Apple devices will grab this) -->
     <link rel="apple-touch-icon" type="image/png" sizes="180x180" href="/favicon-180x180.png">
+    <link rel="stylesheet" href="./css/main.css">
 </head>
 <body>
 <main>
-    <h1>Welcome to my website</h1>
-    <p>Links</p>
-    <ul>
-        <li><a href="https://rndmaccess.github.io/digital-resume/">Resume</a></li>
-        <li><a href="https://rndmaccess.github.io/assorted-discoveries-wiki/">Assorted Discoveries Wiki</a></li>
-    </ul>
+    <header>
+        <h1>rndm_access</h1>
+        <p class="subtitle">Pronounced <em>random access</em></p>
+        <p class="bio">
+            Software developer and open-source creator. I make Minecraft mods, developer tooling, and full-stack web applications.
+        </p>
+        <div class="social-links">
+            <a href="https://github.com/rndmaccess">GitHub</a>
+            <a href="mailto:rndm.access.dev@gmail.com">Email Me</a>
+        </div>
+    </header>
+
+    <section>
+        <h2>Projects &amp; Links</h2>
+        <ul class="project-grid">
+            <li class="project-card">
+                <a href="https://rndmaccess.github.io/digital-resume/">Digital Resume</a>
+                <p>My interactive resume detailing my experience in Java, Python, compilers, network programming, and software architecture.</p>
+                <div class="tags">
+                    <span class="tag">Java</span>
+                    <span class="tag">Python</span>
+                    <span class="tag">Full-Stack</span>
+                </div>
+            </li>
+
+            <li class="project-card">
+                <a href="https://rndmaccess.github.io/assorted-discoveries-wiki/">Assorted Discoveries Wiki</a>
+                <p>Official documentation and configuration reference for my modular Fabric Minecraft mod (9,700+ downloads), featuring client-side search.</p>
+                <div class="tags">
+                    <span class="tag">Fabric API</span>
+                    <span class="tag">Webpack</span>
+                    <span class="tag">JavaScript</span>
+                </div>
+            </li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 rndm_access</p>
+    </footer>
 </main>
 </body>
 </html>

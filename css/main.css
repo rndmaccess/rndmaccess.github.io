@@ -86,6 +86,7 @@ h2 {
 }
 
 .project-card {
+    position: relative;
     background-color: var(--card-bg);
     border: 1px solid var(--border-color);
     border-radius: 8px;
@@ -93,12 +94,24 @@ h2 {
     transition: transform 0.15s ease, border-color 0.2s ease;
 }
 
+.project-card .card-title a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Stretches the link's clickable area over the entire .project-card */
+.project-card .card-title a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+
 .project-card:hover {
     transform: translateY(-2px);
     border-color: var(--accent);
 }
 
-.project-card a {
+.project-card .card-title a {
     color: var(--accent);
     font-size: 1.15rem;
     font-weight: 600;
@@ -107,7 +120,7 @@ h2 {
     margin-bottom: 0.4rem;
 }
 
-.project-card a:hover {
+.project-card .card-title a:hover {
     color: var(--accent-hover);
     text-decoration: underline;
 }
